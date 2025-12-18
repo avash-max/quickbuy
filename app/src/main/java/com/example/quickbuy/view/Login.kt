@@ -1,4 +1,4 @@
-package com.example.finkotlin.view
+package com.example.quickbuy.view
 
 import android.app.Activity
 import android.content.Context
@@ -34,11 +34,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.DialogProperties
-import com.example.finkotlin.repository.UserRepoImpl
-import com.example.finkotlin.ui.theme.Lightgray
-import com.example.finkotlin.viewmodel.UserViewModel
-import com.example.finkotlin.R
-import com.example.finkotlin.view.ui.theme.Yellowish
+import com.example.QuickBuy.R
+import com.example.quickbuy.repository.UserRepoImpl
+import com.example.quickbuy.ui.theme.Lightgray
+import com.example.quickbuy.viewmodel.UserViewModel
+import com.example.quickbuy.view.ui.theme.Yellowish
 
 class Login : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -171,9 +171,9 @@ fun LoginBody() {
                         IconButton(onClick = { visibility = !visibility }) {
                             Icon(
                                 painter = if (!visibility)
-                                    painterResource(R.drawable.baseline_visibility_off_24)
+                                    painterResource(com.example.QuickBuy.R.drawable.logo)
                                 else
-                                    painterResource(R.drawable.baseline_visibility_24),
+                                    painterResource(com.example.QuickBuy.R.drawable.logo),
                                 contentDescription = null
                             )
                         }

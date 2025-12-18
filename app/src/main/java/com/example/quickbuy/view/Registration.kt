@@ -1,4 +1,4 @@
-package com.example.finkotlin.view
+package com.example.quickbuy.view
 
 import android.app.Activity
 import android.app.DatePickerDialog
@@ -57,16 +57,16 @@ import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.finkotlin.R
 import androidx.compose.ui.unit.sp
-import com.example.finkotlin.model.UserModel
-import com.example.finkotlin.viewmodel.UserViewModel
-import com.example.finkotlin.repository.UserRepoImpl
-import com.example.finkotlin.ui.theme.Blue
-import com.example.finkotlin.ui.theme.Green
-import com.example.finkotlin.ui.theme.Lightgray
-import com.example.finkotlin.ui.theme.Mint
-import com.example.finkotlin.view.ui.theme.Yellowish
+import com.example.QuickBuy.R
+import com.example.quickbuy.model.UserModel
+import com.example.quickbuy.viewmodel.UserViewModel
+import com.example.quickbuy.repository.UserRepoImpl
+import com.example.quickbuy.ui.theme.Blue
+import com.example.quickbuy.ui.theme.Green
+import com.example.quickbuy.ui.theme.Lightgray
+import com.example.quickbuy.ui.theme.Mint
+import com.example.quickbuy.view.ui.theme.Yellowish
 
 
 class Registration : ComponentActivity() {

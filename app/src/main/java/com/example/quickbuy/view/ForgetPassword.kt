@@ -1,4 +1,4 @@
-package com.example.finkotlin.view
+package com.example.quickbuy.view
 
 import android.os.Bundle
 import android.util.Log

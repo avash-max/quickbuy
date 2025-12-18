@@ -1,4 +1,4 @@
-package com.example.finkotlin
+package com.example.quickbuy.view
 
 import android.app.Activity
 
@@ -23,11 +23,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.R
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import com.example.finkotlin.view.Login
 import kotlinx.coroutines.delay
 
 class Splash : ComponentActivity() {
@@ -62,7 +62,7 @@ fun SplashScreen(){
             verticalArrangement = Arrangement.Center
         ) {
             Image(
-                painter = painterResource(R.drawable.logo),
+                painter = painterResource(com.example.QuickBuy.R.drawable.logo),
                 contentDescription = null,
                 modifier = Modifier.size(200.dp)
             )

@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "finkotlin"
+rootProject.name = "quickbuy"
 include(":app")

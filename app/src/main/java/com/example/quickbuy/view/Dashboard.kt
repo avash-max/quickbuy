@@ -1,4 +1,4 @@
-package com.example.finkotlin.view
+package com.example.quickbuy.view
 
 import android.app.Activity
 import android.os.Bundle
@@ -22,7 +22,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
-import com.example.finkotlin.R
+import com.example.quickbuy.R
 
 
 class Dashboard : ComponentActivity() {

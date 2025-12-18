@@ -1,9 +1,9 @@
-package com.example.finkotlin.viewmodel
+package com.example.quickbuy.viewmodel
 
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
-import com.example.finkotlin.model.UserModel
-import com.example.finkotlin.repository.UserRepo
+import com.example.quickbuy.model.UserModel
+import com.example.quickbuy.repository.UserRepo
 import com.google.firebase.auth.FirebaseUser
 
 class UserViewModel(val repo: UserRepo): ViewModel() {

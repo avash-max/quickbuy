@@ -1,4 +1,4 @@
-package com.example.finkotlin
+package com.example.quickbuy
 
 import org.junit.Test
 

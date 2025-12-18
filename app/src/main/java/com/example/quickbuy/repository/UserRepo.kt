@@ -1,6 +1,6 @@
-package com.example.finkotlin.repository
+package com.example.quickbuy.repository
 
-import com.example.finkotlin.model.UserModel
+import com.example.quickbuy.model.UserModel
 import com.google.firebase.auth.FirebaseUser
 
 

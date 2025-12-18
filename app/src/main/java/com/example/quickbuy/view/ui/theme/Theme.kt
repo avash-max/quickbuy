@@ -1,4 +1,4 @@
-package com.example.finkotlin.view.ui.theme
+package com.example.quickbuy.view.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

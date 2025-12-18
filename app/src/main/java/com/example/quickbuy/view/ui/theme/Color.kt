@@ -1,4 +1,4 @@
-package com.example.finkotlin.view.ui.theme
+package com.example.quickbuy.view.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

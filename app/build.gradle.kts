@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.finkotlin"
+    namespace = "com.example.quickbuy"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.finkotlin"
+        applicationId = "com.example.QuickBuy"
         minSdk = 27
         targetSdk = 36
         versionCode = 1

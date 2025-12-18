@@ -1,4 +1,4 @@
-package com.example.finkotlin.model
+package com.example.quickbuy.model
 
 data class UserModel(
     var userId: String ="",

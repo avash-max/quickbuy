@@ -1,21 +1,41 @@
 {
   "project_info": {
-    "project_number": "956607103714",
-    "project_id": "inkotlin-6a97a",
-    "storage_bucket": "inkotlin-6a97a.firebasestorage.app"
+    "project_number": "590058040882",
+    "firebase_url": "https://ak47-f4b75-default-rtdb.firebaseio.com",
+    "project_id": "ak47-f4b75",
+    "storage_bucket": "ak47-f4b75.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:956607103714:android:6ff2f77c074be4c5db14bb",
+        "mobilesdk_app_id": "1:590058040882:android:bdfede64e85e4bf223d62b",
         "android_client_info": {
-          "package_name": "com.example.finkotlin"
+          "package_name": "com.example.QuickBuy"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAcdYcuokOn_fuGqJDgXbB6J7aRTIe9o80"
+          "current_key": "AIzaSyA-PV2OWyJsJbk8H4rhUcxS5wjt_wcnjaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590058040882:android:efd4193c85ba910c23d62b",
+        "android_client_info": {
+          "package_name": "com.example.c37c"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-PV2OWyJsJbk8H4rhUcxS5wjt_wcnjaA"
         }
       ],
       "services": {

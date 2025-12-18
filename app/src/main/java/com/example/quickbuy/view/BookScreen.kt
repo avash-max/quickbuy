@@ -1,4 +1,4 @@
-package com.example.finkotlin.view
+package com.example.quickbuy.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.fillMaxSize
